@@ -45,13 +45,14 @@
             this.btnDelete = new System.Windows.Forms.Button();
             this.btnClear = new System.Windows.Forms.Button();
             this.dgvProducts = new System.Windows.Forms.DataGridView();
+            this.btnImportExternal = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(13, 25);
+            this.label1.Location = new System.Drawing.Point(12, 31);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(93, 16);
             this.label1.TabIndex = 0;
@@ -60,7 +61,7 @@
             // 
             // txtProductName
             // 
-            this.txtProductName.Location = new System.Drawing.Point(145, 19);
+            this.txtProductName.Location = new System.Drawing.Point(135, 25);
             this.txtProductName.Name = "txtProductName";
             this.txtProductName.Size = new System.Drawing.Size(146, 22);
             this.txtProductName.TabIndex = 1;
@@ -68,35 +69,35 @@
             // cmbCategory
             // 
             this.cmbCategory.FormattingEnabled = true;
-            this.cmbCategory.Location = new System.Drawing.Point(458, 17);
+            this.cmbCategory.Location = new System.Drawing.Point(510, 17);
             this.cmbCategory.Name = "cmbCategory";
             this.cmbCategory.Size = new System.Drawing.Size(144, 24);
             this.cmbCategory.TabIndex = 2;
             // 
             // txtPrice
             // 
-            this.txtPrice.Location = new System.Drawing.Point(145, 68);
+            this.txtPrice.Location = new System.Drawing.Point(135, 77);
             this.txtPrice.Name = "txtPrice";
             this.txtPrice.Size = new System.Drawing.Size(146, 22);
             this.txtPrice.TabIndex = 3;
             // 
             // txtUniqueId
             // 
-            this.txtUniqueId.Location = new System.Drawing.Point(458, 74);
+            this.txtUniqueId.Location = new System.Drawing.Point(510, 74);
             this.txtUniqueId.Name = "txtUniqueId";
             this.txtUniqueId.Size = new System.Drawing.Size(144, 22);
             this.txtUniqueId.TabIndex = 4;
             // 
             // lblSpecificAttribute
             // 
-            this.lblSpecificAttribute.Location = new System.Drawing.Point(145, 122);
+            this.lblSpecificAttribute.Location = new System.Drawing.Point(135, 131);
             this.lblSpecificAttribute.Name = "lblSpecificAttribute";
             this.lblSpecificAttribute.Size = new System.Drawing.Size(146, 22);
             this.lblSpecificAttribute.TabIndex = 5;
             // 
             // txtStockQuantity
             // 
-            this.txtStockQuantity.Location = new System.Drawing.Point(458, 125);
+            this.txtStockQuantity.Location = new System.Drawing.Point(510, 128);
             this.txtStockQuantity.Name = "txtStockQuantity";
             this.txtStockQuantity.Size = new System.Drawing.Size(144, 22);
             this.txtStockQuantity.TabIndex = 6;
@@ -104,7 +105,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(335, 25);
+            this.label2.Location = new System.Drawing.Point(368, 25);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(62, 16);
             this.label2.TabIndex = 7;
@@ -113,7 +114,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(13, 74);
+            this.label3.Location = new System.Drawing.Point(12, 83);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(38, 16);
             this.label3.TabIndex = 8;
@@ -122,7 +123,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(331, 74);
+            this.label4.Location = new System.Drawing.Point(368, 80);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(66, 16);
             this.label4.TabIndex = 9;
@@ -131,7 +132,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(13, 122);
+            this.label5.Location = new System.Drawing.Point(12, 137);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(106, 16);
             this.label5.TabIndex = 10;
@@ -141,7 +142,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(331, 128);
+            this.label6.Location = new System.Drawing.Point(368, 134);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(92, 16);
             this.label6.TabIndex = 11;
@@ -159,7 +160,7 @@
             // 
             // btnUpdate
             // 
-            this.btnUpdate.Location = new System.Drawing.Point(145, 183);
+            this.btnUpdate.Location = new System.Drawing.Point(135, 183);
             this.btnUpdate.Name = "btnUpdate";
             this.btnUpdate.Size = new System.Drawing.Size(106, 37);
             this.btnUpdate.TabIndex = 13;
@@ -169,7 +170,7 @@
             // 
             // btnDelete
             // 
-            this.btnDelete.Location = new System.Drawing.Point(290, 183);
+            this.btnDelete.Location = new System.Drawing.Point(260, 183);
             this.btnDelete.Name = "btnDelete";
             this.btnDelete.Size = new System.Drawing.Size(107, 37);
             this.btnDelete.TabIndex = 14;
@@ -179,7 +180,7 @@
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(426, 183);
+            this.btnClear.Location = new System.Drawing.Point(387, 183);
             this.btnClear.Name = "btnClear";
             this.btnClear.Size = new System.Drawing.Size(113, 37);
             this.btnClear.TabIndex = 15;
@@ -202,11 +203,23 @@
             this.dgvProducts.TabIndex = 16;
             this.dgvProducts.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvProducts_CellClick);
             // 
+            // btnImportExternal
+            // 
+            this.btnImportExternal.Location = new System.Drawing.Point(521, 183);
+            this.btnImportExternal.Name = "btnImportExternal";
+            this.btnImportExternal.Size = new System.Drawing.Size(133, 37);
+            this.btnImportExternal.TabIndex = 17;
+            this.btnImportExternal.Text = "Import  Product";
+            this.btnImportExternal.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
+            this.btnImportExternal.UseVisualStyleBackColor = true;
+            this.btnImportExternal.Click += new System.EventHandler(this.btnImportExternal_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(882, 553);
+            this.Controls.Add(this.btnImportExternal);
             this.Controls.Add(this.dgvProducts);
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnDelete);
@@ -254,6 +267,7 @@
         private System.Windows.Forms.Button btnDelete;
         private System.Windows.Forms.Button btnClear;
         private System.Windows.Forms.DataGridView dgvProducts;
+        private System.Windows.Forms.Button btnImportExternal;
     }
 }
 

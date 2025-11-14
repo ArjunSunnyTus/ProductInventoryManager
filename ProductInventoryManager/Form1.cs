@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using ProductInventoryManager.Models;
 using ProductInventoryManager.Factory;
+using ProductInventoryManager.Adapters;
 
 namespace ProductInventoryManager
 {
@@ -269,5 +270,24 @@ namespace ProductInventoryManager
             lblSpecificAttribute.Text = row.Cells["Specific"].Value?.ToString();
         }
 
+        private void btnImportExternal_Click(object sender, EventArgs e)
+        {
+            ExternalItem external = new ExternalItem
+            {
+                Code = "EXT100",
+                Title = "Imported Drone",
+                Cost = 499.99,
+                ExtraInfo = "1-year Import Warranty"
+            };
+
+            ExternalItemAdapter adapter = new ExternalItemAdapter(external);
+
+            Product importedProduct = adapter.ConvertToProduct();
+
+            _products.Add(importedProduct);
+            AddProductToGrid(importedProduct);
+
+            MessageBox.Show("External product imported using Adapter Pattern!");
+        }
     }
 }
